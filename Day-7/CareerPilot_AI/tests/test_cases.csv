@@ -1,0 +1,7 @@
+question,expected_intent
+"Suggest career paths for an AIML student",career
+"What skills should I learn for internships?",skills
+"Make a beginner Python learning roadmap",skills
+"Improve my resume summary",resume
+"Ask me beginner interview questions",interview
+"My internship certificate has not arrived",complaint
